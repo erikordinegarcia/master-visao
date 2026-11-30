@@ -615,7 +615,7 @@ h1, h2 {
   padding-bottom: 50px;
   border-bottom: 1px solid rgba(255,255,255,.1);
 }
-.footer__logo { width: 130px; margin-bottom: 18px; }
+.footer__logo { width: 210px; margin-bottom: 18px; }
 .footer__col p { font-size: .88rem; margin-bottom: 14px; line-height: 1.6; }
 .footer__col h4 { color: var(--white); margin-bottom: 18px; font-size: 1rem; }
 .footer__col a { display: block; font-size: .88rem; margin-bottom: 12px; transition: color var(--transition); }
